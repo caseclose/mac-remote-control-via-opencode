@@ -1,4 +1,4 @@
-# OpenCode Remote Control
+# Mac Remote Control via OpenCode
 
 通过手机端或远程 OpenCode 会话，使用 macOS 辅助功能（`AXUIElement`）与 Computer Use（`screencapture` + Apple Vision OCR + `CGEvent` 键鼠控制）实时查看并操控本机桌面应用。
 
@@ -16,10 +16,10 @@
 放到支持 `SKILL.md` 的 Agent 技能目录即可（OpenCode 默认自动发现 `~/.agents/skills/` 和 `~/.config/opencode/skills/`）：
 
 ```bash
-git clone https://github.com/caseclose/opencode-remote-control.git ~/.agents/skills/opencode-remote-control
+git clone https://github.com/caseclose/mac-remote-control-via-opencode.git ~/.agents/skills/mac-remote-control-via-opencode
 ```
 
-装好后无需重启 OpenCode（支持热加载）；手机端直接发自然语言指令即可触发，也可使用 `@opencode-remote-control` 显式调用。
+装好后无需重启 OpenCode（支持热加载）；手机端直接发自然语言指令即可触发，也可使用 `@mac-remote-control-via-opencode` 显式调用。
 
 ## 系统要求与权限
 
@@ -52,7 +52,7 @@ python3 scripts/mac_cu.py screenshot --app "ChatGPT" --ocr
 ## 文件结构
 
 ```text
-opencode-remote-control/
+mac-remote-control-via-opencode/
 ├── SKILL.md
 ├── references/
 │   └── app-profiles.md

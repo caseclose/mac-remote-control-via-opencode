@@ -1,5 +1,5 @@
 ---
-name: opencode-remote-control
+name: mac-remote-control-via-opencode
 description: >-
   Remotely inspect and control macOS desktop applications (including Cursor / Grok Build, ChatGPT,
   Grok Bot, WorkBuddy, DeepSeek Harness, Chrome, WeChat, Feishu) via Accessibility (AXUIElement)
@@ -9,7 +9,7 @@ description: >-
   screenshots, or operate macOS GUI software.
 ---
 
-# OpenCode Remote Control
+# Mac Remote Control via OpenCode
 
 Control this Mac cleanly when the user sends instructions remotely (e.g., from OpenCode mobile).
 Resolve `scripts/mac_cu.py` and `references/app-profiles.md` against this skill's base directory.
